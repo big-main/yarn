@@ -1,0 +1,27 @@
+{
+  "patches": {
+    "pkg:npm/thenify@3.3.0": {
+      "uuid": "c3402f21-e24b-4f59-b93b-b8a7c5487338",
+      "exportedAt": "Thu, 12 Mar 2026 14:57:33 GMT",
+      "files": {
+        "package/index.js": {
+          "beforeHash": "66f184774ac6c2d85744b9387db1f62fa29a8111c339d22399c29449b9f83e92",
+          "afterHash": "5c3077bc137745909ea09e170a7d040a2490a836c3c0bcf904a9ea22bc2bee1c"
+        }
+      },
+      "vulnerabilities": {
+        "GHSA-29xr-v42j-r956": {
+          "cves": [
+            "CVE-2020-7677"
+          ],
+          "summary": "thenify before 3.3.1 made use of unsafe calls to `eval`.",
+          "severity": "CRITICAL",
+          "description": "Versions of thenify prior to 3.3.1 made use of unsafe calls to `eval`. Untrusted user input could thus lead to arbitrary code execution on the host. The patch in version 3.3.1 removes calls to `eval`."
+        }
+      },
+      "description": "",
+      "license": "MIT",
+      "tier": "free"
+    }
+  }
+}
